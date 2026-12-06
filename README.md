@@ -2,7 +2,7 @@
 
 - 🔭 Estou trabalhando com front-end
 - 🌱 Estudando HTML5 e CSS3
-- 💬 Contate-me no email: enf.hsa@gmail.com
+- 💬 Contate-me no email: enf.hsa@outlook.com
 - 😄 Pronouns: ele/dele
 
 ##
